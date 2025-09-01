@@ -18,3 +18,16 @@
 - Permissions to install software packages
 - Optional: Git installed (`git --version`)
 
+## Linux Installation
+
+> Choose one method below. If unsure, prefer **nvm** for per-user, isolated Node installs.
+
+### Using Node Version Manager (nvm)
+> This method installs Node per-user without sudo and lets you switch Node versions easily.
+
+1) **Install nvm**
+```bash
+# Replace <NVM_VERSION> with a tag like v0.39.x
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/<NVM_VERSION>/install.sh | bash
+# or:
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/<NVM_VERSION>/install.sh | bash
